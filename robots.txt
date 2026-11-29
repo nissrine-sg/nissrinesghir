@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nissrine-sg.github.io/nissrinesghir/sitemap.xml
