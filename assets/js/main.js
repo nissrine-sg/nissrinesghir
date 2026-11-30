@@ -95,7 +95,7 @@ const caseEnhancements = {
   "case-aurelia.html": {
     nodes: [
       ["Documents métier", "Sources hétérogènes"],
-      ["Alfresco ECM", "Centralisation · GED"],
+      ["Alfresco", "Gestion documentaire"],
       ["APIs & workflows", "Spring Boot · Angular"],
       ["IA appliquée", "Recherche · qualification"]
     ],
