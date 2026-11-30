@@ -12,6 +12,12 @@
   <meta name="twitter:card" content="summary">
   <title>Contact mission web, IA ou CDI | Nissrine Tech</title>
   <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .contact-form--loading { opacity: .6; pointer-events: none; }
+    .contact-form--loading button { cursor: wait; }
+    .form-confirmation { border: 1px solid #7560e9; border-radius: 18px; padding: 2rem; background: #121d46; color: #fff; }
+    .form-confirmation h2 { margin-top: 0; }
+  </style>
 </head>
 <body>
   <header class="nav"><div class="shell nav-inner"><a class="brand" href="index.html">Nissrine<i>.</i></a><button class="menu" aria-label="Ouvrir le menu">☰</button><nav class="nav-links"><a href="index.html">Accueil</a><a href="about.html">À propos</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a aria-current="page" href="contact.html">Contact</a><a class="nav-cta" href="booking.html">Réserver un appel</a></nav></div></header>
@@ -34,6 +40,7 @@
         <p class="notice">Le message sera envoyé directement à nissrinetech@gmail.com. Si le formulaire ne s’ouvre pas, <a href="mailto:nissrinetech@gmail.com?subject=Demande%20depuis%20le%20portfolio">envoyez un e-mail</a>.</p>
         <p class="notice" id="form-status" hidden role="status">Votre demande a bien été transmise. Nissrine reviendra vers vous dès que possible.</p>
       </form>
+      <section class="form-confirmation" id="form-confirmation" hidden role="status" tabindex="-1"><h2>Message envoyé</h2><p>Merci pour votre demande. Nissrine vous répondra dès que possible.</p><a class="btn alt" href="index.html">Retour à l’accueil</a></section>
     </div></section>
   </main>
   <footer class="footer"><div class="shell"><div class="footer-grid"><div><h3>Nissrine Sghir</h3><p>Full-Stack & Data · Lyon.</p></div><div><h3>Explorer</h3><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a></div><div><h3>Contact</h3><a href="booking.html">Réserver 30 minutes</a></div></div><div class="copyright">© 2026 Nissrine Sghir.</div></div></footer>
@@ -41,23 +48,35 @@
   <script>
     const contactForm = document.querySelector('[data-live-form]');
     const contactStatus = document.getElementById('form-status');
+    const contactConfirmation = document.getElementById('form-confirmation');
     contactForm.addEventListener('submit', async (event) => {
       event.preventDefault();
       const button = contactForm.querySelector('button[type="submit"]');
+      const fields = contactForm.querySelectorAll('input, textarea, button');
+      const formData = new FormData(contactForm);
+      contactForm.classList.add('contact-form--loading');
+      fields.forEach((field) => field.disabled = true);
+      contactForm.setAttribute('aria-busy', 'true');
       button.disabled = true;
       button.textContent = 'Envoi en cours…';
       contactStatus.hidden = false;
       contactStatus.textContent = 'Votre message est en cours d’envoi…';
+      const delayNotice = window.setTimeout(() => { contactStatus.textContent = 'Votre demande est en cours de traitement. Merci de patienter quelques instants.'; }, 5000);
       try {
-        const response = await fetch(contactForm.action, { method: 'POST', body: new FormData(contactForm), headers: { Accept: 'application/json' } });
+        const response = await fetch(contactForm.action, { method: 'POST', body: formData, headers: { Accept: 'application/json' } });
         if (!response.ok) throw new Error('Envoi indisponible');
         contactForm.reset();
-        contactStatus.textContent = 'Votre demande a bien été envoyée. Nissrine reviendra vers vous dès que possible.';
+        contactForm.hidden = true;
+        contactConfirmation.hidden = false;
+        contactConfirmation.focus();
       } catch (error) {
         contactStatus.textContent = 'L’envoi ne peut pas être confirmé. Vous pouvez écrire directement à nissrinetech@gmail.com.';
-      } finally {
-        button.disabled = false;
+        contactForm.classList.remove('contact-form--loading');
+        fields.forEach((field) => field.disabled = false);
+        contactForm.removeAttribute('aria-busy');
         button.textContent = 'Envoyer ma demande';
+      } finally {
+        window.clearTimeout(delayNotice);
       }
     });
   </script>
