@@ -14,8 +14,10 @@
     canvas.style.width = `${size.width}px`; canvas.style.height = `${size.height}px`;
     ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
   };
+  let active = false;
   const draw = () => {
     ctx.clearRect(0, 0, size.width, size.height);
+    if (!active) { requestAnimationFrame(draw); return; }
     for (let x = 0; x < size.width; x += step) for (let y = 0; y < size.height; y += step) {
       const near = Math.hypot(x - pointer.x, y - pointer.y) < step * 2.5;
       if (near) {
@@ -29,7 +31,7 @@
     }
     requestAnimationFrame(draw);
   };
-  hero.addEventListener('pointermove', event => { const rect = hero.getBoundingClientRect(); pointer = { x: event.clientX - rect.left, y: event.clientY - rect.top }; });
-  hero.addEventListener('pointerleave', () => { pointer = { x: -999, y: -999 }; });
+  hero.addEventListener('pointermove', event => { const rect = hero.getBoundingClientRect(); pointer = { x: event.clientX - rect.left, y: event.clientY - rect.top }; active = true; });
+  hero.addEventListener('pointerleave', () => { pointer = { x: -999, y: -999 }; active = false; });
   resize(); new ResizeObserver(resize).observe(hero); draw();
 })();
