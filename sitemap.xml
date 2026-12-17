@@ -1,13 +1,387 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nissrine-sg.github.io/nissrinesghir/</loc></url>
-  <url><loc>https://nissrine-sg.github.io/nissrinesghir/about.html</loc></url>
-  <url><loc>https://nissrine-sg.github.io/nissrinesghir/services.html</loc></url>
-  <url><loc>https://nissrine-sg.github.io/nissrinesghir/expertise.html</loc></url>
-  <url><loc>https://nissrine-sg.github.io/nissrinesghir/portfolio.html</loc></url>
-  <url><loc>https://nissrine-sg.github.io/nissrinesghir/case-orange-france.html</loc></url>
-  <url><loc>https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.html</loc></url>
-  <url><loc>https://nissrine-sg.github.io/nissrinesghir/case-aurelia.html</loc></url>
-  <url><loc>https://nissrine-sg.github.io/nissrinesghir/contact.html</loc></url>
-  <url><loc>https://nissrine-sg.github.io/nissrinesghir/booking.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/index.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/index.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/index.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/index.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/index.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/index.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/index.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/index.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/index.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/index.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/index.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/about.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/about.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/about.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/about.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/about.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/about.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/about.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/about.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/about.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/about.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/about.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/about.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/about.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/about.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/about.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/about.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/about.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/about.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/about.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/services.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/services.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/services.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/services.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/services.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/services.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/services.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/services.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/services.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/services.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/services.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/services.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/services.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/services.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/services.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/services.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/services.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/services.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/services.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/expertise.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/expertise.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/expertise.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/expertise.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/expertise.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/expertise.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/expertise.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/expertise.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/expertise.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/expertise.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/expertise.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/expertise.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/expertise.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/expertise.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/expertise.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/expertise.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/expertise.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/expertise.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/expertise.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/expertise.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/expertise.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/expertise.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/expertise.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/expertise.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/portfolio.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/portfolio.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/portfolio.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/portfolio.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/portfolio.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-orange-france.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-orange-france.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-orange-france.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-orange-france.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-france.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-orange-maroc.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-aurelia.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-aurelia.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-aurelia.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/case-aurelia.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/case-aurelia.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/contact.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/contact.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/contact.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/contact.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/contact.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/contact.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/contact.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/contact.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/contact.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/contact.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/contact.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/contact.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/contact.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/contact.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/contact.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/contact.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/contact.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/contact.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/contact.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/booking.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/booking.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/booking.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/booking.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/booking.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/booking.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/booking.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/booking.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/booking.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/booking.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/booking.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/booking.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/booking.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/booking.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/booking.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/booking.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/booking.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/booking.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/booking.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/booking.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/booking.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/booking.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/booking.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/booking.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/cgu.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/cgu.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/cgu.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/cgu.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/cgu.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/cgu.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/cgu.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/cgu.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/cgu.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/cgu.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/cgu.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/cgu.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/cgu.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/cgu.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/cgu.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/cgu.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/cgu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/cgu.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/cgu.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/cgu.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/cgu.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/privacy.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/privacy.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/privacy.en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/privacy.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/privacy.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/privacy.es.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/privacy.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/privacy.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://nissrine-sg.github.io/nissrinesghir/privacy.ar.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nissrine-sg.github.io/nissrinesghir/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nissrine-sg.github.io/nissrinesghir/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nissrine-sg.github.io/nissrinesghir/privacy.es.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nissrine-sg.github.io/nissrinesghir/privacy.ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nissrine-sg.github.io/nissrinesghir/privacy.html"/>
+  </url>
 </urlset>

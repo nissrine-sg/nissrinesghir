@@ -400,7 +400,9 @@
   picker.innerHTML = '<label for="site-language">Langue</label><select id="site-language" aria-label="Langue du site"><option value="fr">FR</option><option value="en">ENG</option><option value="es">ESP</option><option value="ar">عربي</option></select>';
   nav.appendChild(picker);
 
-  const page = location.pathname.split("/").pop() || "index.html";
+  const fileName = location.pathname.split("/").pop() || "index.html";
+  const pageLanguage = fileName.match(/\.(en|es|ar)\.html$/)?.[1] || "fr";
+  const page = fileName.replace(/\.(en|es|ar)\.html$/, ".html");
   const metaText = {
     "index.html": [
       ["Nissrine Tech | Full-stack developer, web and AI", "Nissrine Tech | Desarrollo full stack, web e IA", "نسرين تك | تطوير متكامل وحلول ويب وذكاء اصطناعي"],
@@ -497,11 +499,12 @@
   const updateLinks = () => {
     document.querySelectorAll('a[href]').forEach((anchor) => {
       const href = anchor.getAttribute("href");
-      if (!/^[\w-]+\.html(?:[?#]|$)/.test(href || "")) return;
+      if (!/^[\w-]+(?:\.(?:en|es|ar))?\.html(?:[?#]|$)/.test(href || "")) return;
       const url = new URL(href, location.href);
-      if (activeLanguage === "fr") url.searchParams.delete("lang");
-      else url.searchParams.set("lang", activeLanguage);
-      const next = `${href.split(/[?#]/)[0]}${url.search}${url.hash}`;
+      url.searchParams.delete("lang");
+      const base = href.split(/[?#]/)[0].replace(/\.(en|es|ar)\.html$/, ".html");
+      const localized = activeLanguage === "fr" ? base : base.replace(/\.html$/, `.${activeLanguage}.html`);
+      const next = `${localized}${url.search}${url.hash}`;
       if (href !== next) anchor.setAttribute("href", next);
     });
   };
@@ -517,21 +520,22 @@
     document.title = activeLanguage === "fr" ? originalTitle : metaText[page]?.[0]?.[columns[activeLanguage] - 1] || originalTitle;
     const description = document.querySelector('meta[name="description"]');
     if (description) description.content = activeLanguage === "fr" ? originalDescription : metaText[page]?.[1]?.[columns[activeLanguage] - 1] || originalDescription;
-    const url = new URL(location.href);
-    if (activeLanguage === "fr") url.searchParams.delete("lang");
-    else url.searchParams.set("lang", activeLanguage);
-    try { history.replaceState(null, "", url); }
-    catch { /* Certains navigateurs limitent l'historique pour les fichiers locaux. */ }
     try { localStorage.setItem("nissrine_site_language", activeLanguage); }
     catch { /* La navigation conserve aussi la langue dans les liens. */ }
   };
 
   const observer = new MutationObserver(() => { translateNew(); updateLinks(); });
   observer.observe(document.body, { childList: true, subtree: true });
-  picker.querySelector("select").addEventListener("change", (event) => render(event.target.value));
+  picker.querySelector("select").addEventListener("change", (event) => {
+    const language = event.target.value;
+    const target = language === "fr" ? page : page.replace(/\.html$/, `.${language}.html`);
+    location.assign(`${target}${location.hash}`);
+  });
   const requested = new URL(location.href).searchParams.get("lang");
-  let saved = "fr";
-  try { saved = localStorage.getItem("nissrine_site_language") || "fr"; }
-  catch { /* Mode navigation privée ou stockage désactivé. */ }
-  render(Object.hasOwn(columns, requested) ? requested : saved);
+  if (Object.hasOwn(columns, requested) && requested !== pageLanguage) {
+    const target = requested === "fr" ? page : page.replace(/\.html$/, `.${requested}.html`);
+    location.replace(`${target}${location.hash}`);
+    return;
+  }
+  render(pageLanguage);
 })();
