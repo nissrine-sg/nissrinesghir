@@ -1,11 +1,9 @@
-# Portfolio de Nissrine Sghir
+# Nissrine Tech — portfolio de Nissrine Sghir
 
-Site statique professionnel, responsive et compatible GitHub Pages.
+Site statique compatible avec GitHub Pages. L’accueil, les services, les études de cas, le contact, la réservation et les pages légales sont disponibles en français, anglais, espagnol et arabe. Le choix de langue se conserve entre les pages ; l’arabe utilise une mise en page de droite à gauche.
 
-## Publication sur GitHub Pages
+Le formulaire de contact utilise FormSubmit. Les rendez-vous ouvrent Google Agenda. Google Analytics est désactivé tant que la personne n’a pas activé les statistiques depuis le pied de page.
 
-1. Créez un dépôt GitHub et ajoutez-y tous les fichiers de ce dossier.
-2. Dans **Settings > Pages**, choisissez **Deploy from a branch**.
-3. Sélectionnez la branche `main` et le dossier `/ (root)`, puis enregistrez.
+Le contenu français reste la source HTML. Les traductions sont intégrées localement dans `assets/js/i18n-home.js` et appliquées côté navigateur. Elles ne créent pas, à elles seules, des URL traduites indexables séparément par les moteurs de recherche.
 
-Le formulaire et les créneaux sont prêts visuellement. Pour recevoir des messages et automatiser les rendez-vous, connectez respectivement Formspree et Calendly.
+Avant une publication, vérifier les textes, les liens, l’affichage mobile et la réception du formulaire. Conserver le fichier de validation Google Search Console dans la racine du dépôt publié.

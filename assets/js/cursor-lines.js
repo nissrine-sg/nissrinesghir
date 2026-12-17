@@ -21,13 +21,13 @@
     for (let x = 0; x < size.width; x += step) for (let y = 0; y < size.height; y += step) {
       const near = Math.hypot(x - pointer.x, y - pointer.y) < step * 2.5;
       if (near) {
-        ctx.strokeStyle = 'rgba(126, 231, 255, .52)'; ctx.lineWidth = 1.5;
+        ctx.strokeStyle = 'rgba(168, 152, 255, .48)'; ctx.lineWidth = 1.5;
         if (Math.hypot(x + step - pointer.x, y - pointer.y) < step * 2.5) { ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + step, y); ctx.stroke(); }
         if (Math.hypot(x - pointer.x, y + step - pointer.y) < step * 2.5) { ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + step); ctx.stroke(); }
       }
       ctx.beginPath(); ctx.arc(x, y, near ? 3.5 : 1.7, 0, Math.PI * 2);
-      ctx.fillStyle = near ? '#7ee7ff' : 'rgba(220, 225, 255, .38)'; ctx.fill();
-      if (near) { ctx.beginPath(); ctx.arc(x, y, 7, 0, Math.PI * 2); ctx.strokeStyle = 'rgba(126, 231, 255, .22)'; ctx.stroke(); }
+      ctx.fillStyle = near ? '#A898FF' : 'rgba(168, 152, 255, .24)'; ctx.fill();
+      if (near) { ctx.beginPath(); ctx.arc(x, y, 7, 0, Math.PI * 2); ctx.strokeStyle = 'rgba(168, 152, 255, .24)'; ctx.stroke(); }
     }
     requestAnimationFrame(draw);
   };

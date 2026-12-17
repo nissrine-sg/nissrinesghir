@@ -1,5 +1,5 @@
 const analytics = document.createElement("script");
-analytics.src = "assets/js/analytics.js";
+analytics.src = "assets/js/analytics.js?v=20261212-review";
 document.head.appendChild(analytics);
 
 const designSystem = document.createElement("link");
@@ -33,16 +33,18 @@ document.querySelectorAll(".nav").forEach((nav) => {
   const brand = nav.querySelector(".brand");
   if (brand) {
     brand.className = "brand brand-tech";
-    brand.innerHTML = '<img src="assets/img/nissrine-tech-logo.png" alt="Nissrine Tech"><span>Nissrine Tech</span>';
+    brand.setAttribute("aria-label", "Nissrine Tech — accueil");
+    brand.innerHTML = '<img src="assets/img/nissrine-tech-logo-original.png" alt="">';
   }
   const navigation = nav.querySelector(".nav-links");
   if (navigation) {
-    navigation.innerHTML = navigationItems.map(([href, label]) => `<a ${href === currentPage ? 'aria-current="page"' : ""} href="${href}">${label}</a>`).join("") + '<a class="nav-cta" href="booking.html">Réserver un appel</a>';
+    navigation.innerHTML = navigationItems.map(([href, label]) => `<a ${href === currentPage ? 'aria-current="page"' : ""} href="${href}">${label}</a>`).join("") + `<a class="nav-cta" ${currentPage === "booking.html" ? 'aria-current="page"' : ""} href="booking.html">Réserver un appel</a>`;
   }
 });
 
 const menu = document.querySelector(".menu");
 const links = document.querySelector(".nav-links");
+menu?.setAttribute("aria-expanded", "false");
 menu?.addEventListener("click", () => {
   const open = links.classList.toggle("open");
   menu.setAttribute("aria-expanded", open);
@@ -119,10 +121,15 @@ if (enhancement && resultBlock) {
     <section class="tradeoffs"><span>DEC</span><h2>Décisions et compromis</h2><div class="tradeoff-grid">${decisions}</div></section>`);
 }
 
-document.querySelectorAll('a[href="booking.html"], a[href*="calendar.app.google"]').forEach((link) => {
-  link.addEventListener("click", () => {
-    if (typeof window.gtag === "function") window.gtag("event", "booking_click", { link_url: link.href });
-  });
+document.addEventListener("click", (event) => {
+  const link = event.target.closest("a[href]");
+  if (!link || typeof window.gtag !== "function") return;
+  const href = link.getAttribute("href") || "";
+  let eventName;
+  if (href === "booking.html" || href.includes("calendar.app.google")) eventName = "booking_click";
+  else if (href.startsWith("mailto:")) eventName = "contact_email_click";
+  else if (href.toLowerCase().endsWith(".pdf")) eventName = "cv_download";
+  if (eventName) window.gtag("event", eventName, { link_url: link.href });
 });
 
 document.querySelectorAll("form:not([data-live-form])").forEach((form) => form.addEventListener("submit", (event) => {
@@ -145,5 +152,8 @@ document.querySelectorAll("p, small, .notice").forEach((element) => {
 });
 
 document.querySelectorAll(".footer").forEach((footer) => {
-  footer.innerHTML = `<div class="shell"><div class="footer-grid"><div><h3>Nissrine Tech</h3><p>Solutions digitales sur mesure.<br>Full-Stack, Data & IA · Lyon.</p></div><div><h3>Explorer</h3><a href="about.html">À propos</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a></div><div><h3>Contact</h3><a href="mailto:nissrinetech@gmail.com">nissrinetech@gmail.com</a><a href="booking.html">Prendre rendez-vous</a></div></div><div class="copyright">© 2026 Nissrine Sghir. Tous droits réservés.<span class="footer-legal"><a href="cgu.html">CGU</a><a href="privacy.html">Politique de confidentialité</a></span></div></div>`;
+  footer.innerHTML = `<div class="shell"><div class="footer-grid"><div><h3>Nissrine Tech</h3><p>Solutions digitales sur mesure.<br>Full-Stack, Data & IA · Lyon.</p></div><div><h3>Explorer</h3><a href="about.html">À propos</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a></div><div><h3>Contact</h3><a href="mailto:nissrinetech@gmail.com">nissrinetech@gmail.com</a><a href="booking.html">Prendre rendez-vous</a></div></div><div class="copyright has-footer-links"><span class="copyright-main"><img class="footer-logo" src="assets/img/nissrine-tech-logo-original.png" alt="">© 2026 Nissrine Sghir. Tous droits réservés.</span><span class="footer-legal"><a href="cgu.html">CGU</a><a href="privacy.html">Politique de confidentialité</a></span></div></div>`;
 });
+const languageScript = document.createElement("script");
+languageScript.src = "assets/js/i18n-home.js?v=20261217-full-site";
+document.head.appendChild(languageScript);
