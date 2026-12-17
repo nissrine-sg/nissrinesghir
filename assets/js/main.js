@@ -49,7 +49,16 @@ menu?.addEventListener("click", () => {
   const open = links.classList.toggle("open");
   menu.setAttribute("aria-expanded", open);
 });
-document.querySelectorAll(".nav-links a").forEach((link) => link.addEventListener("click", () => links.classList.remove("open")));
+document.querySelectorAll(".nav-links a").forEach((link) => link.addEventListener("click", () => {
+  links.classList.remove("open");
+  menu?.setAttribute("aria-expanded", "false");
+}));
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !links?.classList.contains("open")) return;
+  links.classList.remove("open");
+  menu?.setAttribute("aria-expanded", "false");
+  menu?.focus();
+});
 
 const observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
   if (entry.isIntersecting) entry.target.classList.add("on");
@@ -110,7 +119,7 @@ const caseEnhancements = {
   }
 };
 
-const currentCase = window.location.pathname.split("/").pop();
+const currentCase = (window.location.pathname.split("/").pop() || "").replace(/\.(en|es|ar)\.html$/, ".html");
 const enhancement = caseEnhancements[currentCase];
 const resultBlock = document.querySelector(".case-story .result-block");
 if (enhancement && resultBlock) {
@@ -126,7 +135,7 @@ document.addEventListener("click", (event) => {
   if (!link || typeof window.gtag !== "function") return;
   const href = link.getAttribute("href") || "";
   let eventName;
-  if (href === "booking.html" || href.includes("calendar.app.google")) eventName = "booking_click";
+  if (/^booking(?:\.(?:en|es|ar))?\.html(?:[?#]|$)/.test(href) || href.includes("calendar.app.google")) eventName = "booking_click";
   else if (href.startsWith("mailto:")) eventName = "contact_email_click";
   else if (href.toLowerCase().endsWith(".pdf")) eventName = "cv_download";
   if (eventName) window.gtag("event", eventName, { link_url: link.href });

@@ -21,7 +21,8 @@ const replaceMeta = (html, name, value) => html.replace(new RegExp(`(<meta (?:na
 for (const file of files) {
   const path = join(root, `${file}.html`);
   let french = readFileSync(path, 'utf8');
-  french = french.replaceAll('main.js?v=20261217-full-site', 'main.js?v=20261217-locales').replaceAll('i18n-home.js?v=20261217-full-site', 'i18n-home.js?v=20261217-locales');
+  french = french.replaceAll('main.js?v=20261217-full-site', 'main.js?v=20261217-polish').replaceAll('main.js?v=20261217-locales', 'main.js?v=20261217-polish').replaceAll('i18n-home.js?v=20261217-full-site', 'i18n-home.js?v=20261217-locales').replaceAll('cursor-lines.js?v=20261210-original', 'cursor-lines.js?v=20261217-polish');
+  french = french.replaceAll('theme-v5.css?v=20261217-full-site', 'theme-v5.css?v=20261217-polish');
   french = french.replace(/<!-- locale-alternates -->[\s\S]*?<!-- \/locale-alternates -->\s*/g, '');
   if (file !== '404') french = french.replace('</head>', `  ${alternates(file)}\n</head>`);
   writeFileSync(path, french);
