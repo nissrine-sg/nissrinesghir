@@ -10,8 +10,10 @@ document.head.appendChild(designSystem);
 const loader = document.createElement("div");
 loader.className = "site-loader";
 loader.setAttribute("role", "status");
-loader.setAttribute("aria-label", "Chargement du site");
-loader.innerHTML = '<div class="loader-inner"><div class="loader-brand"><span>Nissrine Tech</span><span>Chargement</span></div><div class="loader-track"><span></span></div></div>';
+const loadingText = ({ en: "Loading", es: "Cargando", ar: "جارٍ التحميل" })[document.documentElement.lang] || "Chargement";
+const loadingLabel = ({ en: "Loading the site", es: "Cargando el sitio", ar: "جارٍ تحميل الموقع" })[document.documentElement.lang] || "Chargement du site";
+loader.setAttribute("aria-label", loadingLabel);
+loader.innerHTML = `<div class="loader-inner"><div class="loader-brand"><span>Nissrine Tech</span><span>${loadingText}</span></div><div class="loader-track"><span></span></div></div>`;
 document.body.prepend(loader);
 const hideLoader = () => {
   loader.classList.add("is-hidden");
@@ -38,6 +40,7 @@ document.querySelectorAll(".nav").forEach((nav) => {
   }
   const navigation = nav.querySelector(".nav-links");
   if (navigation) {
+    navigation.id = "site-navigation";
     navigation.innerHTML = navigationItems.map(([href, label]) => `<a ${href === currentPage ? 'aria-current="page"' : ""} href="${href}">${label}</a>`).join("") + `<a class="nav-cta" ${currentPage === "booking.html" ? 'aria-current="page"' : ""} href="booking.html">Réserver un appel</a>`;
   }
 });
@@ -45,6 +48,7 @@ document.querySelectorAll(".nav").forEach((nav) => {
 const menu = document.querySelector(".menu");
 const links = document.querySelector(".nav-links");
 menu?.setAttribute("aria-expanded", "false");
+menu?.setAttribute("aria-controls", "site-navigation");
 menu?.addEventListener("click", () => {
   const open = links.classList.toggle("open");
   menu.setAttribute("aria-expanded", open);
@@ -164,5 +168,5 @@ document.querySelectorAll(".footer").forEach((footer) => {
   footer.innerHTML = `<div class="shell"><div class="footer-grid"><div><h3>Nissrine Tech</h3><p>Solutions digitales sur mesure.<br>Full-Stack, Data & IA · Lyon.</p></div><div><h3>Explorer</h3><a href="about.html">À propos</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a></div><div><h3>Contact</h3><a href="mailto:nissrinetech@gmail.com">nissrinetech@gmail.com</a><a href="booking.html">Prendre rendez-vous</a></div></div><div class="copyright has-footer-links"><span class="copyright-main"><img class="footer-logo" src="assets/img/nissrine-tech-logo-original.png" alt="">© 2026 Nissrine Sghir. Tous droits réservés.</span><span class="footer-legal"><a href="cgu.html">CGU</a><a href="privacy.html">Politique de confidentialité</a></span></div></div>`;
 });
 const languageScript = document.createElement("script");
-languageScript.src = "assets/js/i18n-home.js?v=20261217-locales";
+languageScript.src = "assets/js/i18n-home.js?v=20261217-audit";
 document.head.appendChild(languageScript);

@@ -388,6 +388,7 @@
     ["Nissrine Tech — accueil", "Nissrine Tech — home", "Nissrine Tech — inicio", "نسرين تك — الرئيسية"],
     ["Ouvrir le menu", "Open menu", "Abrir menú", "فتح القائمة"],
     ["Langue du site", "Site language", "Idioma del sitio", "لغة الموقع"],
+    ["Aller au contenu", "Skip to content", "Ir al contenido", "الانتقال إلى المحتوى"],
     ["Aurelia Datalab AI · Depuis juillet 2025", "Aurelia Datalab AI · Since July 2025", "Aurelia Datalab AI · Desde julio de 2025", "Aurelia Datalab AI · منذ يوليو 2025"],
     ["Aurelia Datalab AI · Depuis 2025", "Aurelia Datalab AI · Since 2025", "Aurelia Datalab AI · Desde 2025", "Aurelia Datalab AI · منذ 2025"],
     ["Applications métier · 2021—2022", "Business applications · 2021—2022", "Aplicaciones empresariales · 2021—2022", "تطبيقات أعمال · 2021—2022"]
