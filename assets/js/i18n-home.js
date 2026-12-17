@@ -61,7 +61,7 @@
     ["Full-Stack, Data & IA · Lyon.", "Full-stack, Data & AI · Lyon.", "Full stack, Datos e IA · Lyon.", "تطوير متكامل وبيانات وذكاء اصطناعي · ليون."],
     ["Explorer", "Explore", "Explorar", "استكشف"],
     ["Prendre rendez-vous", "Book a meeting", "Reservar una cita", "حجز موعد"],
-    ["© 2026 Nissrine Sghir. Tous droits réservés.", "© 2026 Nissrine Sghir. All rights reserved.", "© 2026 Nissrine Sghir. Todos los derechos reservados.", "© 2026 نسرين الصغير. جميع الحقوق محفوظة."],
+    ["© 2026 Nissrine Sghir. Tous droits réservés.", "© 2026 Nissrine Sghir. All rights reserved.", "© 2026 Nissrine Sghir. Todos los derechos reservados.", "© 2026 نسرين صغير. جميع الحقوق محفوظة."],
     ["CGU", "Terms of use", "Condiciones de uso", "شروط الاستخدام"],
     ["Politique de confidentialité", "Privacy policy", "Política de privacidad", "سياسة الخصوصية"]
   ];
@@ -70,7 +70,7 @@
     ["La technologie a de la valeur quand elle simplifie vraiment le quotidien.", "Technology matters when it genuinely makes everyday life easier.", "La tecnología aporta valor cuando facilita de verdad la vida cotidiana.", "تكتسب التكنولوجيا قيمتها حين تُسهّل الحياة اليومية فعلًا."],
     ["Je conçois des solutions fiables, documentées, sécurisées et orientées business.", "I design reliable, documented, secure solutions focused on business needs.", "Diseño soluciones fiables, documentadas, seguras y orientadas al negocio.", "أصمّم حلولًا موثوقة وموثّقة وآمنة تركّز على احتياجات الأعمال."],
     ["Ingénieure, partenaire, facilitatrice.", "Engineer, partner, problem-solver.", "Ingeniera, colaboradora y facilitadora.", "مهندسة وشريكة وميسّرة للحلول."],
-    ["Je suis Nissrine Sghir, ingénieure logicielle Full Stack spécialisée en développement d’applications, intégration d’APIs, automatisation de workflows et valorisation de données.", "I am Nissrine Sghir, a full-stack software engineer specialising in application development, API integration, workflow automation and making data useful.", "Soy Nissrine Sghir, ingeniera de software full stack especializada en desarrollo de aplicaciones, integración de API, automatización de flujos de trabajo y aprovechamiento de datos.", "أنا نسرين الصغير، مهندسة برمجيات متكاملة متخصصة في تطوير التطبيقات وتكامل واجهات البرمجة وأتمتة سير العمل والاستفادة من البيانات."],
+    ["Je suis Nissrine Sghir, ingénieure logicielle Full Stack spécialisée en développement d’applications, intégration d’APIs, automatisation de workflows et valorisation de données.", "I am Nissrine Sghir, a full-stack software engineer specialising in application development, API integration, workflow automation and making data useful.", "Soy Nissrine Sghir, ingeniera de software full stack especializada en desarrollo de aplicaciones, integración de API, automatización de flujos de trabajo y aprovechamiento de datos.", "أنا نسرين صغير، مهندسة برمجيات متكاملة متخصصة في تطوير التطبيقات وتكامل واجهات البرمجة وأتمتة سير العمل والاستفادة من البيانات."],
     ["Mon parcours réunit des expériences chez Orange Innovation France, Orange Maroc et Aurelia Datalab AI, autour du développement Full Stack, des APIs, de la data et de l’IA appliquée.", "My experience includes work at Orange Innovation France, Orange Maroc and Aurelia Datalab AI in full-stack development, APIs, data and applied AI.", "Mi trayectoria incluye experiencias en Orange Innovation France, Orange Maroc y Aurelia Datalab AI en desarrollo full stack, API, datos e IA aplicada.", "تشمل خبرتي العمل لدى Orange Innovation France وOrange Maroc وAurelia Datalab AI في التطوير المتكامل وواجهات البرمجة والبيانات والذكاء الاصطناعي التطبيقي."],
     ["Chez Aurelia Datalab AI, j’ai également travaillé sur des workflows et des solutions de gestion documentaire : une expérience sectorielle qui enrichit ma pratique, sans définir l’ensemble de mon profil.", "At Aurelia Datalab AI, I also worked on workflows and document-management solutions: sector experience that enriches my work without defining my entire profile.", "En Aurelia Datalab AI también trabajé en flujos de trabajo y gestión documental: una experiencia sectorial que enriquece mi práctica sin definir todo mi perfil.", "عملت أيضًا لدى Aurelia Datalab AI على سير العمل وحلول إدارة الوثائق؛ وهي خبرة متخصصة تُثري عملي دون أن تختزل ملفي المهني."],
     ["J’associe les compétences techniques — Java, Python, Angular, Spring Boot, data et IA — à une approche produit : UX/UI, Figma et amélioration des parcours.", "I combine technical skills — Java, Python, Angular, Spring Boot, data and AI — with a product approach: UX/UI, Figma and user-journey improvements.", "Combino competencias técnicas — Java, Python, Angular, Spring Boot, datos e IA — con un enfoque de producto: UX/UI, Figma y mejora de recorridos.", "أجمع بين المهارات التقنية — Java وPython وAngular وSpring Boot والبيانات والذكاء الاصطناعي — ومنهجية المنتج في تجربة المستخدم وFigma وتحسين المسارات."],
@@ -175,7 +175,7 @@
     ["Conditions générales d’utilisation", "Terms of use", "Condiciones de uso", "شروط الاستخدام"],
     ["Les règles applicables à la consultation et à l’utilisation de ce portfolio.", "The rules that apply when viewing and using this portfolio.", "Normas aplicables a la consulta y utilización de este portafolio.", "القواعد المطبّقة على تصفح هذا الموقع واستخدامه."],
     ["Objet du site", "Purpose of the site", "Objeto del sitio", "غرض الموقع"],
-    ["Ce site présente le parcours, les compétences et une sélection de réalisations professionnelles de Nissrine Sghir. Son contenu est fourni à titre informatif.", "This site presents Nissrine Sghir's background, skills and selected professional work. Its content is provided for information only.", "Este sitio presenta la trayectoria, las competencias y una selección de trabajos profesionales de Nissrine Sghir. Su contenido es informativo.", "يعرض هذا الموقع مسيرة نسرين الصغير ومهاراتها ومجموعة من أعمالها المهنية. يُقدَّم محتواه لأغراض معلوماتية فقط."],
+    ["Ce site présente le parcours, les compétences et une sélection de réalisations professionnelles de Nissrine Sghir. Son contenu est fourni à titre informatif.", "This site presents Nissrine Sghir's background, skills and selected professional work. Its content is provided for information only.", "Este sitio presenta la trayectoria, las competencias y una selección de trabajos profesionales de Nissrine Sghir. Su contenido es informativo.", "يعرض هذا الموقع مسيرة نسرين صغير ومهاراتها ومجموعة من أعمالها المهنية. يُقدَّم محتواه لأغراض معلوماتية فقط."],
     ["Accès et disponibilité", "Access and availability", "Acceso y disponibilidad", "الوصول والتوافر"],
     ["L’accès au site est gratuit. Le site peut être modifié, suspendu ou rendu temporairement indisponible pour maintenance, mise à jour ou raison technique.", "Access to the site is free. The site may be changed, suspended or temporarily unavailable for maintenance, updates or technical reasons.", "El acceso al sitio es gratuito. El sitio puede modificarse, suspenderse o no estar disponible temporalmente por mantenimiento, actualizaciones o motivos técnicos.", "الوصول إلى الموقع مجاني. قد يُعدَّل الموقع أو يُعلَّق أو يصبح غير متاح مؤقتًا بسبب الصيانة أو التحديثات أو أسباب تقنية."],
     ["Propriété intellectuelle", "Intellectual property", "Propiedad intelectual", "الملكية الفكرية"],
@@ -191,7 +191,7 @@
     ["Dernière mise à jour : septembre 2026.", "Last updated: September 2026.", "Última actualización: septiembre de 2026.", "آخر تحديث: سبتمبر 2026."],
     ["Les données traitées, leur finalité et vos moyens de contrôle.", "The data processed, why it is processed and how you can control it.", "Los datos tratados, su finalidad y sus opciones de control.", "البيانات المعالجة وأغراضها ووسائل التحكم فيها."],
     ["Responsable du site", "Site operator", "Responsable del sitio", "مسؤول الموقع"],
-    ["Nissrine Sghir est responsable des données collectées directement depuis ce portfolio. Toute demande peut être envoyée à", "Nissrine Sghir is responsible for data collected directly through this portfolio. Requests may be sent to", "Nissrine Sghir es responsable de los datos recogidos directamente mediante este portafolio. Las solicitudes pueden enviarse a", "نسرين الصغير مسؤولة عن البيانات التي تُجمع مباشرة عبر هذا الموقع. يمكن إرسال الطلبات إلى"],
+    ["Nissrine Sghir est responsable des données collectées directement depuis ce portfolio. Toute demande peut être envoyée à", "Nissrine Sghir is responsible for data collected directly through this portfolio. Requests may be sent to", "Nissrine Sghir es responsable de los datos recogidos directamente mediante este portafolio. Las solicitudes pueden enviarse a", "نسرين صغير مسؤولة عن البيانات التي تُجمع مباشرة عبر هذا الموقع. يمكن إرسال الطلبات إلى"],
     ["Mesure d’audience", "Audience measurement", "Medición de audiencia", "قياس الزيارات"],
     ["Aucune mesure d’audience n’est activée sans action de votre part. Depuis « Statistiques et cookies » en bas de page, vous pouvez autoriser Google Analytics à mesurer les pages consultées et certains clics utiles (prise de rendez-vous, contact et téléchargement du CV). Vous pouvez retirer cet accord au même endroit à tout moment. Le site reste accessible sans cette mesure.", "No audience measurement is enabled without your action. Under ‘Statistics and cookies’ at the bottom of the page, you may allow Google Analytics to measure pages viewed and selected clicks (booking, contact and CV download). You can withdraw this choice there at any time. The site remains accessible without measurement.", "No se activa la medición de audiencia sin su acción. En «Estadísticas y cookies», al pie de página, puede permitir que Google Analytics mida las páginas vistas y algunos clics (reserva, contacto y descarga del CV). Puede retirar su elección allí en cualquier momento. El sitio sigue accesible sin esta medición.", "لا يُفعّل قياس الزيارات دون إجراء من جانبكم. من خلال «الإحصاءات وملفات تعريف الارتباط» أسفل الصفحة، يمكنكم السماح لـGoogle Analytics بقياس الصفحات المعروضة وبعض النقرات (الحجز والتواصل وتنزيل السيرة الذاتية). يمكنكم سحب الموافقة هناك في أي وقت، ويبقى الموقع متاحًا دون القياس."],
     ["Formulaire de contact", "Contact form", "Formulario de contacto", "نموذج التواصل"],
@@ -203,7 +203,7 @@
     ["Services externes", "External services", "Servicios externos", "الخدمات الخارجية"],
     ["Les liens vers Google Agenda, GitHub et d’autres sites ouvrent des services indépendants. Leur fonctionnement et leurs traitements de données relèvent de leurs éditeurs respectifs.", "Links to Google Calendar, GitHub and other sites open independent services. Their operation and data processing are the responsibility of their respective providers.", "Los enlaces a Google Calendar, GitHub y otros sitios abren servicios independientes. Su funcionamiento y tratamiento de datos corresponden a sus respectivos proveedores.", "تفتح الروابط إلى تقويم Google وGitHub ومواقع أخرى خدمات مستقلة. تقع مسؤولية تشغيلها ومعالجة بياناتها على مزوّديها."],
     ["Dernière mise à jour : décembre 2026.", "Last updated: December 2026.", "Última actualización: diciembre de 2026.", "آخر تحديث: ديسمبر 2026."],
-    ["Page introuvable — Nissrine Sghir", "Page not found — Nissrine Sghir", "Página no encontrada — Nissrine Sghir", "الصفحة غير موجودة — نسرين الصغير"],
+    ["Page introuvable — Nissrine Sghir", "Page not found — Nissrine Sghir", "Página no encontrada — Nissrine Sghir", "الصفحة غير موجودة — نسرين صغير"],
     ["Erreur 404", "Error 404", "Error 404", "خطأ 404"],
     ["Cette page n’existe pas.", "This page does not exist.", "Esta página no existe.", "هذه الصفحة غير موجودة."],
     ["Revenons à l’essentiel.", "Let's return to the essentials.", "Volvamos a lo esencial.", "لنعد إلى الصفحة الرئيسية."]
@@ -410,15 +410,15 @@
       ["Full-stack web, mobile and AI development. Available for projects across France and open to permanent roles.", "Desarrollo web, móvil e IA. Disponible para proyectos en toda Francia y abierta a puestos permanentes.", "تطوير الويب والجوال والذكاء الاصطناعي. متاحة لمشاريع في أنحاء فرنسا وفرص العمل الدائم."]
     ],
     "about.html": [
-      ["About Nissrine Sghir | Full-stack software engineer", "Sobre Nissrine Sghir | Ingeniera full stack", "نبذة عن نسرين الصغير | مهندسة برمجيات متكاملة"],
-      ["Discover Nissrine Sghir's background in full-stack development, Java, Spring Boot, Angular, React, data and AI.", "Conozca la trayectoria de Nissrine Sghir en desarrollo full stack, Java, Spring Boot, Angular, React, datos e IA.", "تعرّفوا على خبرة نسرين الصغير في التطوير المتكامل وJava وSpring Boot وAngular وReact والبيانات والذكاء الاصطناعي."]
+      ["About Nissrine Sghir | Full-stack software engineer", "Sobre Nissrine Sghir | Ingeniera full stack", "نبذة عن نسرين صغير | مهندسة برمجيات متكاملة"],
+      ["Discover Nissrine Sghir's background in full-stack development, Java, Spring Boot, Angular, React, data and AI.", "Conozca la trayectoria de Nissrine Sghir en desarrollo full stack, Java, Spring Boot, Angular, React, datos e IA.", "تعرّفوا على خبرة نسرين صغير في التطوير المتكامل وJava وSpring Boot وAngular وReact والبيانات والذكاء الاصطناعي."]
     ],
     "services.html": [
       ["Web, AI and automation services | Nissrine Tech", "Servicios web, IA y automatización | Nissrine Tech", "خدمات الويب والذكاء الاصطناعي والأتمتة | نسرين تك"],
       ["Websites, applications, SEO, automation, AI, data, integrations and maintenance across France.", "Sitios web, aplicaciones, SEO, automatización, IA, datos, integraciones y mantenimiento en toda Francia.", "مواقع وتطبيقات وتحسين بحث وأتمتة وذكاء اصطناعي وبيانات وتكامل وصيانة في أنحاء فرنسا."]
     ],
     "portfolio.html": [
-      ["Case studies | Nissrine Sghir", "Casos de estudio | Nissrine Sghir", "دراسات حالة | نسرين الصغير"],
+      ["Case studies | Nissrine Sghir", "Casos de estudio | Nissrine Sghir", "دراسات حالة | نسرين صغير"],
       ["Full-stack, web, mobile, API, data and applied-AI case studies by Nissrine Sghir.", "Casos de desarrollo full stack, web, móvil, API, datos e IA aplicada de Nissrine Sghir.", "دراسات حالة في التطوير المتكامل والويب والجوال والبيانات والذكاء الاصطناعي التطبيقي." ]
     ],
     "expertise.html": [
@@ -446,14 +446,14 @@
       ["Web and mobile in-store shopping journey: Orange Maroc case study.", "Recorrido de compra en tienda mediante web y móvil: caso Orange Maroc.", "تجربة شراء داخل المتجر عبر الويب والجوال: دراسة حالة Orange Maroc."]
     ],
     "cgu.html": [
-      ["Terms of use | Nissrine Sghir", "Condiciones de uso | Nissrine Sghir", "شروط الاستخدام | نسرين الصغير"],
-      ["Terms governing the use of Nissrine Sghir's portfolio.", "Condiciones de uso del portafolio de Nissrine Sghir.", "الشروط التي تنظّم استخدام موقع نسرين الصغير."]
+      ["Terms of use | Nissrine Sghir", "Condiciones de uso | Nissrine Sghir", "شروط الاستخدام | نسرين صغير"],
+      ["Terms governing the use of Nissrine Sghir's portfolio.", "Condiciones de uso del portafolio de Nissrine Sghir.", "الشروط التي تنظّم استخدام موقع نسرين صغير."]
     ],
     "privacy.html": [
-      ["Privacy policy | Nissrine Sghir", "Política de privacidad | Nissrine Sghir", "سياسة الخصوصية | نسرين الصغير"],
-      ["How data is processed on Nissrine Sghir's portfolio.", "Cómo se tratan los datos en el portafolio de Nissrine Sghir.", "كيفية معالجة البيانات على موقع نسرين الصغير."]
+      ["Privacy policy | Nissrine Sghir", "Política de privacidad | Nissrine Sghir", "سياسة الخصوصية | نسرين صغير"],
+      ["How data is processed on Nissrine Sghir's portfolio.", "Cómo se tratan los datos en el portafolio de Nissrine Sghir.", "كيفية معالجة البيانات على موقع نسرين صغير."]
     ],
-    "404.html": [["Page not found | Nissrine Sghir", "Página no encontrada | Nissrine Sghir", "الصفحة غير موجودة | نسرين الصغير"], ["", "", ""]]
+    "404.html": [["Page not found | Nissrine Sghir", "Página no encontrada | Nissrine Sghir", "الصفحة غير موجودة | نسرين صغير"], ["", "", ""]]
   };
   const originalTitle = document.title;
   const originalDescription = document.querySelector('meta[name="description"]')?.content;

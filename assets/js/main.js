@@ -168,5 +168,5 @@ document.querySelectorAll(".footer").forEach((footer) => {
   footer.innerHTML = `<div class="shell"><div class="footer-grid"><div><h3>Nissrine Tech</h3><p>Solutions digitales sur mesure.<br>Full-Stack, Data & IA · Lyon.</p></div><div><h3>Explorer</h3><a href="about.html">À propos</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a></div><div><h3>Contact</h3><a href="mailto:nissrinetech@gmail.com">nissrinetech@gmail.com</a><a href="booking.html">Prendre rendez-vous</a></div></div><div class="copyright has-footer-links"><span class="copyright-main"><img class="footer-logo" src="assets/img/nissrine-tech-logo-original.png" alt="">© 2026 Nissrine Sghir. Tous droits réservés.</span><span class="footer-legal"><a href="cgu.html">CGU</a><a href="privacy.html">Politique de confidentialité</a></span></div></div>`;
 });
 const languageScript = document.createElement("script");
-languageScript.src = "assets/js/i18n-home.js?v=20261217-audit";
+languageScript.src = "assets/js/i18n-home.js?v=20261217-name";
 document.head.appendChild(languageScript);
